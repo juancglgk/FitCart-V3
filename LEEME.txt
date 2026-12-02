@@ -1,0 +1,44 @@
+# FitCart V3 – actualización de proveedores de IA
+
+Este paquete contiene **solo los archivos que debes sustituir** en tu repositorio `FitCart-V3`:
+
+1. `llm.py` → raíz del repositorio.
+2. `.github/workflows/actualizar-ofertas.yml` → misma ruta dentro del repositorio.
+3. `.env.example` → raíz (solo referencia para ejecución local).
+
+No reemplaces `scraper.py`, `ofertas.json`, `cache_llm.json`, `app.js`, `index.html` ni `styles.css`.
+
+## Secretos necesarios en GitHub
+
+En Settings → Secrets and variables → Actions añade:
+
+- `GEMINI_API_KEY` (ya lo tienes).
+- `GROQ_API_KEY` (si quieres usar Groq).
+- `OPENROUTER_API_KEY` (nuevo; crea la clave en https://openrouter.ai/keys).
+
+No pegues claves en archivos ni en el chat. Si no añades `OPENROUTER_API_KEY`, ese proveedor se omitirá y la cadena seguirá con los demás.
+
+## Orden
+
+`Gemini (gemini-3.5-flash-lite) → Groq (GPT-OSS 120B / GPT-OSS 20B / Qwen 3.8 27B) → OpenRouter (openrouter/free)`.
+
+Los identificadores de Groq se basan en su catálogo de modelos consultado el 2-12-2026. La disponibilidad, cuotas y precios pueden variar por cuenta. OpenRouter Free tiene límites publicados de 20 solicitudes/minuto y 50 al día; no garantiza capacidad suficiente para todos los folletos. `openrouter/free` elige un modelo gratuito disponible.
+
+## Qué cambia
+
+- Actualiza el modelo predeterminado de Gemini.
+- Elimina de la rotación los IDs Groq que aparecen como 404 en el registro aportado.
+- Añade OpenRouter como tercer proveedor.
+- Reintenta errores 429 y 5xx de forma limitada y pasa al siguiente proveedor ante errores permanentes o agotamiento.
+- Conserva la interfaz que usa `scraper.py`: `crear_cadena_desde_entorno`, `Cadena`, `SinProveedores` y `CacheLLM`.
+- La verificación del workflow ya no falla únicamente porque las ofertas conservadas no tengan la fecha de hoy. Sigue comprobando que el JSON existe, no está vacío y tiene IDs únicos.
+
+## Instalación web de GitHub
+
+Para cada archivo: abre el archivo existente → lápiz Edit → reemplaza todo el contenido por el del archivo del paquete → Commit changes.
+
+Después crea el secreto `OPENROUTER_API_KEY` y ejecuta Actions → Actualizar Folletos FitCart → Run workflow.
+
+## Importante
+
+Este paquete no modifica la extracción específica de productos ni garantiza que cada precio detectado sea correcto. Tras la primera ejecución revisa el artefacto `debug-aldi` y ejecuta `python validar_ofertas.py` si trabajas en local. El workflow mantiene las ofertas existentes si un proveedor no puede procesar páginas; no debe interpretarse una ejecución verde como garantía de extracción completa.
