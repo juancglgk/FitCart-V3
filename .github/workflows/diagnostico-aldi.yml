@@ -1,0 +1,91 @@
+name: Diagnostico Aldi y extraccion
+
+"on":
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL del folleto (vacío = folleto de la semana actual)"
+        required: false
+        default: ""
+      pages:
+        description: "Páginas a extraer: all, 5,8,10 o 3-9"
+        required: false
+        default: "all"
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install "playwright>=1.40,<2" "pymupdf>=1.24,<2"
+
+      - name: Instalar Chromium
+        run: playwright install --with-deps chromium
+
+      - name: Calcular URL del folleto
+        id: url
+        run: |
+          URL="${{ github.event.inputs.url }}"
+          if [ -z "$URL" ]; then
+            URL="$(python -c "from datetime import date; i=date.today().isocalendar(); print(f'https://www.aldi.es/folleto/semanal-{i.week}-{i.year}.html?page=1')")"
+          fi
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "Folleto: $URL"
+
+      - name: Diagnosticar y descargar folleto Aldi
+        id: aldi
+        run: |
+          set +e
+          python -u diagnostico_aldi.py --url "${{ steps.url.outputs.url }}" --region "Península" --out "diagnosticos/aldi"
+          RESULT=$?
+          echo "exit_code=$RESULT" >> "$GITHUB_OUTPUT"
+          if [ "$RESULT" -eq 0 ] || [ "$RESULT" -eq 2 ]; then
+            echo "Diagnóstico terminado."
+          else
+            echo "Error ejecutando el diagnóstico."
+            exit "$RESULT"
+          fi
+
+      - name: Extraer candidatos de productos (sin IA ni OCR)
+        if: steps.aldi.outputs.exit_code == '0'
+        run: |
+          PDF_PATH="$(find diagnosticos/aldi -type f -name '*.pdf' | head -n 1)"
+          python -u aldi_extractor.py --pdf "$PDF_PATH" --out "diagnosticos/aldi/aldi_candidates.json" --pages "${{ github.event.inputs.pages || 'all' }}"
+
+      - name: Guardar diagnóstico y extracción
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultados-aldi-diagnostico-y-extraccion
+          path: diagnosticos/aldi/
+          if-no-files-found: warn
+          retention-days: 14
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install "pymupdf>=1.24,<2"
+      - name: Ejecutar pruebas
+        run: python -m unittest discover -s tests -v

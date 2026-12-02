@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.playwright/
+diagnosticos/
+*.log
+*.tmp
+# cache_llm.json SÍ se sube: es lo que evita repetir llamadas a la IA entre ejecuciones

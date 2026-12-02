@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="description" content="FitCart España: ofertas reales de Lidl, DIA y Aldi, 100 recetas fitness con plan semanal inteligente y registro de gimnasio." />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <title>FitCart España — Ofertas, 100 Recetas & Gym</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div class="brand">
+        <div class="brand-logo">🛒</div>
+        <div>
+          <h1>FitCart España</h1>
+          <div class="brand-sub">
+            <span class="dot-live"></span>
+            <span id="syncStatus">Cargando ofertas...</span>
+          </div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btnInstall" class="icon-btn btn-install" title="Instalar en Android">📲 Instalar</button>
+        <button id="btnRefresh" class="icon-btn" title="Actualizar ofertas">🔄</button>
+        <button id="btnTheme" class="icon-btn" title="Modo oscuro/claro">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= VISTA 1: OFERTAS ================= -->
+    <section id="view-ofertas" class="view active">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Ofertas activas</div>
+          <div class="stat-val green" id="statTotalOffers">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Mayor dto.</div>
+          <div class="stat-val indigo" id="statMaxDto">0%</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">En tu cesta</div>
+          <div class="stat-val" id="statCartCount">0</div>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <input id="offerSearch" class="input" type="search" placeholder="Buscar pollo, atún, yogur, Aldi..." />
+        <select id="offerSort" class="input">
+          <option value="dto">🔥 % Dto.</option>
+          <option value="ahorro">💰 Ahorro €</option>
+          <option value="precio">⬇️ Precio</option>
+          <option value="kg">⚖️ €/kg</option>
+        </select>
+      </div>
+
+      <div class="filter-bar-extra">
+        <label class="switch-label" for="toggleHideDrinks">
+          <input type="checkbox" id="toggleHideDrinks" checked />
+          <span>🚫 Ocultar alcohol y bebidas</span>
+        </label>
+        <span id="hiddenDrinksCount" style="color:var(--muted); font-size:0.74rem;"></span>
+      </div>
+
+      <div class="chips" id="vigenciaChips">
+        <button class="chip active" data-vigencia="ACTIVA">✅ Activas hoy</button>
+        <button class="chip" data-vigencia="PROXIMA">🗓️ Próxima semana</button>
+        <button class="chip" data-vigencia="ALL">Todas</button>
+      </div>
+
+      <div class="chips" id="superChips">
+        <button class="chip active" data-super="ALL">Todos</button>
+        <button class="chip" data-super="Lidl">🔵 Lidl</button>
+        <button class="chip" data-super="DIA">🔴 DIA</button>
+        <button class="chip" data-super="Aldi">🟣 Aldi</button>
+      </div>
+
+      <div class="chips" id="tagChips">
+        <button class="chip active" data-tag="ALL">Todas</button>
+        <button class="chip" data-tag="proteina">🥩 Proteína</button>
+        <button class="chip" data-tag="carbo">🍚 Carbos</button>
+        <button class="chip" data-tag="verdura">🥦 Fruta/Verdura</button>
+        <button class="chip" data-tag="lacteo">🥛 Lácteos</button>
+        <button class="chip" data-tag="otro">🛒 Otros</button>
+      </div>
+
+      <div id="offersList"></div>
+    </section>
+
+    <!-- ================= VISTA 2: 100 RECETAS & PLAN ================= -->
+    <section id="view-recetas" class="view">
+      <div class="plan-box">
+        <div class="section-title" style="margin-bottom:8px;">
+          <span>📅 Plan Semanal Inteligente (con ofertas)</span>
+          <button id="btnTogglePlan" class="btn btn-sm btn-ghost">Ocultar</button>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px;">
+          <select id="planDieta" class="input" style="width:100%;">
+            <option value="ALL">Dieta: Todas</option>
+            <option value="proteica">🥩 Alta en proteína</option>
+            <option value="equilibrada">⚖️ Equilibrada</option>
+            <option value="baja_grasa">🍃 Baja en grasa</option>
+            <option value="keto">🥑 Keto / Low-Carb</option>
+          </select>
+          <select id="planObj" class="input" style="width:100%;">
+            <option value="ALL">Objetivo: Todos</option>
+            <option value="definicion">🔥 Definición</option>
+            <option value="mantenimiento">🎯 Mantenimiento</option>
+            <option value="volumen">💪 Volumen</option>
+          </select>
+        </div>
+        <div style="display:flex; gap:8px;">
+          <button id="btnGenPlan" class="btn btn-primary btn-full">✨ Generar 7 días</button>
+          <button id="btnPlanToCart" class="btn btn-accent btn-full" style="display:none;">🛒 Pasar a Cesta</button>
+        </div>
+        <div id="planContainer"></div>
+      </div>
+
+      <div class="search-row">
+        <input id="recipeSearch" class="input" type="search" placeholder="Buscar entre las 100 recetas..." />
+      </div>
+
+      <div class="chips" id="mealChips">
+        <button class="chip active" data-meal="ALL">Todas (100)</button>
+        <button class="chip" data-meal="desayuno">🌅 Desayuno (20)</button>
+        <button class="chip" data-meal="comida">🍽️ Comida (35)</button>
+        <button class="chip" data-meal="cena">🌙 Cena (30)</button>
+        <button class="chip" data-meal="snack">⚡ Snack (15)</button>
+        <button class="chip" id="chipOnlyMatch" data-only-match="0">🏷️ Con ofertas</button>
+      </div>
+
+      <div class="chips" id="recipeSuperChips">
+        <button class="chip active" data-rsuper="ALL">🏬 Todos los súper</button>
+        <button class="chip" data-rsuper="Lidl">🔵 Solo Lidl</button>
+        <button class="chip" data-rsuper="DIA">🔴 Solo DIA</button>
+        <button class="chip" data-rsuper="Aldi">🟣 Solo Aldi</button>
+      </div>
+
+      <div id="recipesList"></div>
+    </section>
+
+    <!-- ================= VISTA 3: CESTA ================= -->
+    <section id="view-cesta" class="view">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Artículos</div>
+          <div class="stat-val" id="cartItemsTotal">0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Total est.</div>
+          <div class="stat-val green" id="cartPriceTotal">0,00€</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Ahorro</div>
+          <div class="stat-val indigo" id="cartSavingsTotal">0,00€</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex; gap:8px;">
+          <input id="customCartInput" class="input" type="text" placeholder="Añadir producto manual (ej. Huevos L)..." />
+          <button id="btnAddCustom" class="btn btn-primary">+</button>
+        </div>
+      </div>
+
+      <div style="display:flex; gap:8px; margin-bottom:12px;">
+        <button id="btnShareCart" class="btn btn-accent btn-full">📤 Compartir lista</button>
+        <button id="btnClearBought" class="btn btn-ghost">🧹 Comprados</button>
+        <button id="btnClearAll" class="btn btn-danger">🗑️</button>
+      </div>
+
+      <div id="cartList"></div>
+    </section>
+
+    <!-- ================= VISTA 4: GYM ================= -->
+    <section id="view-gym" class="view">
+      <!-- Temporizador de descanso -->
+      <div class="timer-card">
+        <div style="font-size:0.76rem; text-transform:uppercase; letter-spacing:1px; color:#94a3b8; font-weight:700;">⏱️ Temporizador de descanso</div>
+        <div id="timerDisplay" class="timer-display">01:30</div>
+        <div class="timer-btns">
+          <button class="btn btn-sm btn-ghost" style="background:rgba(255,255,255,0.12);color:#fff;border:none;" onclick="setTimer(60)">60s</button>
+          <button class="btn btn-sm btn-ghost" style="background:rgba(255,255,255,0.12);color:#fff;border:none;" onclick="setTimer(90)">90s</button>
+          <button class="btn btn-sm btn-ghost" style="background:rgba(255,255,255,0.12);color:#fff;border:none;" onclick="setTimer(120)">2m</button>
+          <button class="btn btn-sm btn-ghost" style="background:rgba(255,255,255,0.12);color:#fff;border:none;" onclick="setTimer(180)">3m</button>
+          <button id="btnTimerToggle" class="btn btn-sm btn-primary" onclick="toggleTimer()">▶ Iniciar</button>
+          <button class="btn btn-sm btn-danger" onclick="resetTimer()">↺</button>
+        </div>
+      </div>
+
+      <!-- Creador de Rutinas Personalizadas por Día (Día 1, Día 2...) -->
+      <div class="card">
+        <div class="section-title">
+          <span>🗓️ Mis Rutinas por Día</span>
+          <button id="btnAddDay" class="btn btn-sm btn-accent" onclick="addRoutineDay()">+ Nuevo Día</button>
+        </div>
+        <div class="chips" id="routineDayChips" style="margin-bottom:8px;"></div>
+        <div id="customRoutineEditor"></div>
+      </div>
+
+      <!-- Registrar serie -->
+      <div class="card">
+        <div class="section-title">📝 Registrar serie realizada</div>
+        <input id="gymExercise" class="input" type="text" placeholder="Ej: Press banca, Sentadilla, Dominadas..." list="exerciseSuggestions" />
+        <datalist id="exerciseSuggestions">
+          <option value="Press banca barra"></option>
+          <option value="Press inclinado mancuernas"></option>
+          <option value="Sentadilla libre"></option>
+          <option value="Peso muerto rumano"></option>
+          <option value="Prensa de piernas"></option>
+          <option value="Dominadas"></option>
+          <option value="Remo con barra"></option>
+          <option value="Jalón al pecho"></option>
+          <option value="Press militar"></option>
+          <option value="Elevaciones laterales"></option>
+          <option value="Curl bíceps barra"></option>
+          <option value="Extensiones tríceps polea"></option>
+        </datalist>
+        <div class="form-grid">
+          <input id="gymSets" class="input" type="number" min="1" placeholder="Series" value="4" />
+          <input id="gymReps" class="input" type="number" min="1" placeholder="Reps" value="10" />
+          <input id="gymWeight" class="input" type="number" step="0.5" min="0" placeholder="Kg" value="40" />
+        </div>
+        <button id="btnAddGym" class="btn btn-primary btn-full">➕ Guardar serie (calcula 1RM)</button>
+      </div>
+
+      <!-- Calculadora rápida de macros -->
+      <div class="card">
+        <div class="section-title">🔥 Calculadora rápida de Kcal y Proteína</div>
+        <div class="form-grid">
+          <input id="calcWeight" class="input" type="number" placeholder="Peso (kg)" value="75" />
+          <select id="calcGoal" class="input" style="width:100%;">
+            <option value="def">Definición</option>
+            <option value="mant">Mantenimiento</option>
+            <option value="vol">Volumen</option>
+          </select>
+          <button class="btn btn-accent" onclick="calcMacros()">Calcular</button>
+        </div>
+        <div id="calcResult" style="font-size:0.82rem; color:var(--muted); margin-top:6px;"></div>
+      </div>
+
+      <!-- Progreso 1RM -->
+      <div class="card">
+        <div class="section-title">📈 Progreso de fuerza (1RM estimado)</div>
+        <select id="progressExercise" class="input" style="width:100%; margin-bottom:8px;"></select>
+        <div id="progressChart"></div>
+      </div>
+
+      <!-- Historial y PRs -->
+      <div class="card">
+        <div class="section-title">
+          <span>🏆 Historial y Récords (1RM)</span>
+          <button class="btn btn-sm btn-danger" onclick="clearGymLogs()">Limpiar</button>
+        </div>
+        <div id="gymLogsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-view="ofertas">
+      <span class="nav-ico">🏷️</span><span>Ofertas</span>
+    </button>
+    <button class="nav-btn" data-view="recetas">
+      <span class="nav-ico">🥗</span><span>100 Recetas</span>
+    </button>
+    <button class="nav-btn" data-view="cesta">
+      <span class="nav-ico">🛒</span><span>Cesta</span>
+      <span id="cartNavBadge" class="nav-badge">0</span>
+    </button>
+    <button class="nav-btn" data-view="gym">
+      <span class="nav-ico">💪</span><span>Gym</span>
+    </button>
+  </nav>
+
+  <div id="toast"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
