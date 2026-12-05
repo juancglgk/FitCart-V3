@@ -19,8 +19,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_37459004",
@@ -40,10 +40,33 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_506e7def",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FAUSTINO VII Vino tinto joven 75 cl",
+    "precio": 5.7,
+    "precioSocio": 2.85,
+    "precioAnterior": 5.7,
+    "precioPorKg": 3.8,
+    "descuentoPct": 50,
+    "ahorro": 2.85,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_f70b5fbf",
@@ -65,8 +88,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_e3dd9edd",
@@ -88,8 +111,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6b93ed36",
@@ -112,7 +135,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_f12d66df",
@@ -132,10 +155,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_c0b55d00",
@@ -155,10 +178,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e1bea6dc",
@@ -181,7 +204,7 @@
     "estadoVigencia": "activa",
     "pagina": 53,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_693b1ed6",
@@ -201,10 +224,33 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_8f292ad8",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Tomate pera a granel kg",
+    "precio": 1.39,
+    "precioSocio": 0.89,
+    "precioAnterior": 1.39,
+    "precioPorKg": 0.89,
+    "descuentoPct": 36,
+    "ahorro": 0.5,
+    "unidad": "kg",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a145d941",
@@ -227,7 +273,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_09a6221e",
@@ -250,7 +296,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_236e7315",
@@ -272,38 +318,15 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_0a865e2d",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Coliflor A granel kg",
-    "precio": 1.69,
-    "precioSocio": 1.15,
-    "precioAnterior": 1.69,
-    "precioPorKg": 1.15,
-    "descuentoPct": 32,
-    "ahorro": 0.54,
-    "unidad": "kg",
-    "tag": "verdura",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_8f292ad8",
+    "id": "ES_Lidl_35818143",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "Tomate pera a granel kg",
+    "producto": "Naranja a granel kg",
     "precio": 1.39,
     "precioSocio": 0.95,
     "precioAnterior": 1.39,
@@ -318,8 +341,8 @@
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
     "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_dbbb3c5f",
@@ -342,7 +365,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ea155432",
@@ -365,7 +388,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_e8fdef81",
@@ -388,7 +411,30 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_c91519e4",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Aguacate 700 g",
+    "precio": 4.99,
+    "precioSocio": 3.49,
+    "precioAnterior": 4.99,
+    "precioPorKg": 4.99,
+    "descuentoPct": 30,
+    "ahorro": 1.5,
+    "unidad": "ud",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fc2798b0",
@@ -409,9 +455,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_477db313",
@@ -434,7 +480,53 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_0a40082f",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Manzana roja 2kg",
+    "precio": 2.39,
+    "precioSocio": 1.69,
+    "precioAnterior": 2.39,
+    "precioPorKg": 0.85,
+    "descuentoPct": 29,
+    "ahorro": 0.7,
+    "unidad": "ud",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 1,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_788459cc",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Limón kg",
+    "precio": 2.09,
+    "precioSocio": 1.49,
+    "precioAnterior": 2.09,
+    "precioPorKg": 1.49,
+    "descuentoPct": 29,
+    "ahorro": 0.6,
+    "unidad": "kg",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 1,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_cc297d57",
@@ -457,30 +549,30 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_dadb1a8c",
+    "id": "ES_Lidl_09cc935e",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "Lechuga romana ud",
-    "precio": 1.05,
-    "precioSocio": 0.75,
-    "precioAnterior": 1.05,
-    "precioPorKg": null,
+    "producto": "Tomate cherry pera 500 g",
+    "precio": 1.95,
+    "precioSocio": 1.39,
+    "precioAnterior": 1.95,
+    "precioPorKg": 2.78,
     "descuentoPct": 29,
-    "ahorro": 0.3,
+    "ahorro": 0.56,
     "unidad": "ud",
     "tag": "verdura",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ad62cb93",
@@ -500,10 +592,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_a1552ee7",
@@ -525,8 +617,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_da0ec386",
@@ -548,8 +640,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_a434126f",
@@ -572,7 +664,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a782ef8a",
@@ -595,7 +687,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d8534006",
@@ -618,7 +710,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_70ac18e7",
@@ -641,7 +733,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_91389051",
@@ -664,7 +756,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f8991723",
@@ -687,7 +779,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_97143b50",
@@ -708,9 +800,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_91a1dba2",
@@ -733,7 +825,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c0f6d855",
@@ -756,7 +848,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_da6e5c17",
@@ -779,7 +871,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2bc0a933",
@@ -802,7 +894,7 @@
     "estadoVigencia": "activa",
     "pagina": 51,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_c2fd5d0e",
@@ -824,8 +916,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_f4ccc67b",
@@ -847,8 +939,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_2db835d5",
@@ -870,8 +962,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_15644314",
@@ -893,8 +985,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f02a7cb8",
@@ -917,7 +1009,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f8fd6f1c",
@@ -940,7 +1032,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_7bf52c38",
@@ -962,8 +1054,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_48a6667d",
@@ -985,8 +1077,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_df015733",
@@ -1008,8 +1100,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_953d7581",
@@ -1032,7 +1124,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_286f18e6",
@@ -1054,8 +1146,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b57e661f",
@@ -1077,8 +1169,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_3ccb74a2",
@@ -1100,8 +1192,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_116d1d91",
@@ -1123,8 +1215,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_56495704",
@@ -1147,18 +1239,18 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_bede32c3",
+    "id": "ES_Lidl_29e0ebaf",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "MARS Mars / Snickers / Twix pack",
+    "producto": "MARS Mars / Snickers / Twix 5 x 50 g",
     "precio": 4.29,
     "precioSocio": 3.29,
     "precioAnterior": 4.29,
-    "precioPorKg": null,
+    "precioPorKg": 13.16,
     "descuentoPct": 23,
     "ahorro": 1.0,
     "unidad": "pack",
@@ -1168,9 +1260,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b02ed948",
@@ -1192,8 +1284,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_61b42b66",
@@ -1214,9 +1306,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1d368665",
@@ -1239,30 +1331,30 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_180f3d13",
+    "id": "ES_Lidl_e5f1fe18",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "COMBINO Hélices vegetales 1 kg",
+    "producto": "CHEF SELECT Croquetas de jamón 500 g",
     "precio": 1.29,
     "precioSocio": 0.99,
     "precioAnterior": 1.29,
-    "precioPorKg": 1.25,
+    "precioPorKg": 1.98,
     "descuentoPct": 23,
     "ahorro": 0.3,
     "unidad": "ud",
-    "tag": "carbo",
+    "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_283443ea",
@@ -1285,7 +1377,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_6a8e399b",
@@ -1308,7 +1400,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ae373689",
@@ -1331,7 +1423,7 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_3b5f4096",
@@ -1354,30 +1446,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_051d2640",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "TRATTORIA ALFREDO Pizza de atún Al horno de piedra 2 x 355 g",
-    "precio": 4.47,
-    "precioSocio": 3.49,
-    "precioAnterior": 4.47,
-    "precioPorKg": 5.0,
-    "descuentoPct": 22,
-    "ahorro": 0.98,
-    "unidad": "pack",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_800b5584",
@@ -1399,31 +1468,31 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_e5f1fe18",
+    "id": "ES_Lidl_bc7bc5ab",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "CHEF SELECT Croquetas de jamón 500 g",
+    "producto": "COMBINO Hélices vegetales con tomate y espinacas 1 kg",
     "precio": 2.89,
     "precioSocio": 2.25,
     "precioAnterior": 2.89,
-    "precioPorKg": 4.5,
+    "precioPorKg": 1.25,
     "descuentoPct": 22,
     "ahorro": 0.64,
     "unidad": "ud",
-    "tag": "proteina",
+    "tag": "carbo",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_f9f33916",
@@ -1445,8 +1514,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f2f5d456",
@@ -1467,9 +1536,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_4211ea2c",
@@ -1490,9 +1559,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_f1736786",
@@ -1514,31 +1583,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_2c826425",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "TRATTORIA ALFREDO Pizza margarita Al horno de piedra 3 x 300 g",
-    "precio": 4.49,
-    "precioSocio": 3.55,
-    "precioAnterior": 4.49,
-    "precioPorKg": 3.28,
-    "descuentoPct": 21,
-    "ahorro": 0.94,
-    "unidad": "pack",
-    "tag": "carbo",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d8ebc518",
@@ -1559,9 +1605,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_469e243e",
@@ -1584,7 +1630,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_408a6c82",
@@ -1607,7 +1653,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_513016b2",
@@ -1630,7 +1676,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_b7374df9",
@@ -1653,7 +1699,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b5e847d8",
@@ -1676,7 +1722,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_89a20593",
@@ -1699,7 +1745,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c10e884b",
@@ -1722,7 +1768,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_709e1d9b",
@@ -1745,7 +1791,30 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_9c7161fb",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Patas de pulpo cocidas 400 g",
+    "precio": 14.99,
+    "precioSocio": 11.99,
+    "precioAnterior": 14.99,
+    "precioPorKg": 29.98,
+    "descuentoPct": 20,
+    "ahorro": 3.0,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_dac4300e",
@@ -1768,7 +1837,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_94a321e7",
@@ -1785,13 +1854,13 @@
     "unidad": "ud",
     "tag": "lacteo",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_2e1353bb",
@@ -1814,7 +1883,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_59de9b42",
@@ -1837,7 +1906,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_12c418f2",
@@ -1859,8 +1928,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 2,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_f353b9b8",
@@ -1880,33 +1949,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_c7a742aa",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "DELUXE Selección de patés 10 x 20 g",
-    "precio": 6.99,
-    "precioSocio": 5.59,
-    "precioAnterior": 6.99,
-    "precioPorKg": 27.95,
-    "descuentoPct": 20,
-    "ahorro": 1.4,
-    "unidad": "pack",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_798eed74",
@@ -1927,9 +1973,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_cc0baef5",
@@ -1951,8 +1997,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 2,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bcea2bb0",
@@ -1975,7 +2021,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_2e6504ef",
@@ -1997,8 +2043,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 2,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_10bd8bdb",
@@ -2019,9 +2065,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_2be4eb70",
@@ -2044,7 +2090,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_9eb7f8de",
@@ -2066,8 +2112,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a5854a64",
@@ -2090,7 +2136,30 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_91f35ec8",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "TRATTORIA ALFREDO Pizza de atún 2 x 355 g",
+    "precio": 4.44,
+    "precioSocio": 3.55,
+    "precioAnterior": 4.44,
+    "precioPorKg": 5.0,
+    "descuentoPct": 20,
+    "ahorro": 0.89,
+    "unidad": "pack",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_94dbca69",
@@ -2112,8 +2181,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1c5d2b09",
@@ -2134,9 +2203,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_95de0a5e",
@@ -2159,14 +2228,14 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_e99c687c",
+    "id": "ES_Lidl_904991fd",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "30 huevos de gallinas criadas en suelo",
+    "producto": "30 huevos Huevos de gallinas Criadas en suelo",
     "precio": 3.75,
     "precioSocio": 2.99,
     "precioAnterior": 3.75,
@@ -2181,31 +2250,8 @@
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
     "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_e0e7f8b5",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "NIXE Atún claro natural 6 x 56 g",
-    "precio": 3.75,
-    "precioSocio": 2.99,
-    "precioAnterior": 3.75,
-    "precioPorKg": 8.9,
-    "descuentoPct": 20,
-    "ahorro": 0.76,
-    "unidad": "pack",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_07f396f5",
@@ -2227,8 +2273,31 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_7b327ab3",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "OCEAN SEA Tartar de salmón ahumado 80 g",
+    "precio": 3.49,
+    "precioSocio": 2.79,
+    "precioAnterior": 3.49,
+    "precioPorKg": 34.9,
+    "descuentoPct": 20,
+    "ahorro": 0.7,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_19b2bf5c",
@@ -2251,7 +2320,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_402fe09e",
@@ -2268,13 +2337,36 @@
     "unidad": "pack",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_c7a742aa",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "DELUXE Selección de patés 10 x 20 g",
+    "precio": 2.99,
+    "precioSocio": 2.39,
+    "precioAnterior": 2.99,
+    "precioPorKg": 11.95,
+    "descuentoPct": 20,
+    "ahorro": 0.6,
+    "unidad": "pack",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_bc4f01fd",
@@ -2296,8 +2388,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_a66c14b4",
@@ -2319,8 +2411,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_51d7a7e2",
@@ -2342,8 +2434,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_8c515268",
@@ -2365,8 +2457,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b203d769",
@@ -2388,8 +2480,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_82080c86",
@@ -2411,8 +2503,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5bea4a31",
@@ -2435,30 +2527,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_bc38a6c0",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "HACHÓN Vino blanco Uva: Sauvignon 75 cl",
-    "precio": 2.44,
-    "precioSocio": 1.95,
-    "precioAnterior": 2.44,
-    "precioPorKg": 2.6,
-    "descuentoPct": 20,
-    "ahorro": 0.49,
-    "unidad": "ud",
-    "tag": "verdura",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a208379d",
@@ -2481,7 +2550,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f41888b8",
@@ -2504,7 +2573,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8f625725",
@@ -2527,7 +2596,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_d716c5b0",
@@ -2550,7 +2619,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_3ed8a559",
@@ -2571,9 +2640,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e5bbb5df",
@@ -2596,7 +2665,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_c7a341c5",
@@ -2619,7 +2688,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_70092a33",
@@ -2642,7 +2711,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f4f38419",
@@ -2665,7 +2734,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2589d3ed",
@@ -2686,9 +2755,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_4692c4ec",
@@ -2711,7 +2780,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_4b0dc962",
@@ -2734,7 +2803,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_0c588468",
@@ -2756,11 +2825,11 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_0348fac7",
+    "id": "ES_Lidl_ceb57160",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
@@ -2771,16 +2840,16 @@
     "precioPorKg": null,
     "descuentoPct": 18,
     "ahorro": 1.6,
-    "unidad": "kg",
+    "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-11 al 2026-12-13",
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_4fa58701",
@@ -2803,7 +2872,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c581551a",
@@ -2824,9 +2893,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2a55ba88",
@@ -2849,7 +2918,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bc265429",
@@ -2872,7 +2941,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_17b76e6f",
@@ -2894,8 +2963,8 @@
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
     "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_bd07730b",
@@ -2917,8 +2986,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_e1f2ed54",
@@ -2941,7 +3010,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c425c27a",
@@ -2962,16 +3031,16 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_c9e57815",
+    "id": "ES_Lidl_c0edfbb4",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "HACHÓN Vino blanco 75 cl",
+    "producto": "HACHÓN Vino blanco Verdejo 75 cl",
     "precio": 1.94,
     "precioSocio": 1.59,
     "precioAnterior": 1.94,
@@ -2979,15 +3048,15 @@
     "descuentoPct": 18,
     "ahorro": 0.35,
     "unidad": "ud",
-    "tag": "otro",
+    "tag": "verdura",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_6398838c",
@@ -3010,7 +3079,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f7d1e62f",
@@ -3031,9 +3100,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_821aa780",
@@ -3050,13 +3119,13 @@
     "unidad": "ud",
     "tag": "verdura",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_4eb9f717",
@@ -3079,7 +3148,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_42f296e4",
@@ -3102,7 +3171,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a76c54af",
@@ -3125,7 +3194,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_7c7653c0",
@@ -3148,7 +3217,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_be6ac6e0",
@@ -3171,7 +3240,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bbccc586",
@@ -3192,9 +3261,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_14c0d75b",
@@ -3217,7 +3286,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_6fe5976d",
@@ -3240,7 +3309,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_17a5d42d",
@@ -3260,10 +3329,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_72aca741",
@@ -3286,7 +3355,30 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_e0e7f8b5",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "NIXE Atún claro natural 6 x 56 g",
+    "precio": 2.98,
+    "precioSocio": 2.48,
+    "precioAnterior": 2.98,
+    "precioPorKg": 8.9,
+    "descuentoPct": 17,
+    "ahorro": 0.5,
+    "unidad": "pack",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 1,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_7bfa670c",
@@ -3309,7 +3401,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_50843a05",
@@ -3332,7 +3424,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9ca51c04",
@@ -3353,9 +3445,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_326f8e7a",
@@ -3376,9 +3468,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 15,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 17,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_b8ce372e",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Jamón cocido 150 g",
+    "precio": 2.27,
+    "precioSocio": 1.89,
+    "precioAnterior": 2.27,
+    "precioPorKg": 12.6,
+    "descuentoPct": 17,
+    "ahorro": 0.38,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_f7421fc1",
@@ -3401,7 +3516,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0e143436",
@@ -3424,7 +3539,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5401671d",
@@ -3445,9 +3560,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f8c3cca9",
@@ -3464,13 +3579,13 @@
     "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_646f41a3",
@@ -3491,9 +3606,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_81cc6f20",
@@ -3514,9 +3629,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ddbdacd8",
@@ -3537,9 +3652,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_76db2315",
@@ -3562,7 +3677,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f8b60a6d",
@@ -3585,7 +3700,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_33c45ee5",
@@ -3606,32 +3721,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_4b538de3",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "CHEF SELECT Canelón de carne 1,1 kg",
-    "precio": 5.49,
-    "precioSocio": 4.59,
-    "precioAnterior": 5.49,
-    "precioPorKg": 4.17,
-    "descuentoPct": 16,
-    "ahorro": 0.9,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e16e6a1c",
@@ -3653,8 +3745,31 @@
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
     "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_06b05437",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "OCEAN SEA Preparado de marisco 685 g",
+    "precio": 4.29,
+    "precioSocio": 3.59,
+    "precioAnterior": 4.29,
+    "precioPorKg": 5.24,
+    "descuentoPct": 16,
+    "ahorro": 0.7,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bf2686ef",
@@ -3677,7 +3792,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_513aae83",
@@ -3700,7 +3815,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_2391e435",
@@ -3723,7 +3838,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_90b209b0",
@@ -3744,9 +3859,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_67804b1a",
@@ -3769,7 +3884,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e9b71e71",
@@ -3792,7 +3907,7 @@
     "estadoVigencia": "activa",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_666a4ea6",
@@ -3813,32 +3928,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_307916e4",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Filete de salmón Aprox. 300 g",
-    "precio": 9.98,
-    "precioSocio": 8.49,
-    "precioAnterior": 9.98,
-    "precioPorKg": 20.69,
-    "descuentoPct": 15,
-    "ahorro": 1.49,
-    "unidad": "kg",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bbe86f7f",
@@ -3861,14 +3953,14 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_25ae7577",
+    "id": "ES_Lidl_e9d34b3c",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "MEZQUIRIZ Vino rosado 75 cl",
+    "producto": "MEZQUIRIZ Vino rosado D.O. Navarra 75 cl",
     "precio": 4.46,
     "precioSocio": 3.79,
     "precioAnterior": 4.46,
@@ -3882,9 +3974,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 5,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 7,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b4d00d77",
@@ -3907,7 +3999,30 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_29d106cc",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "TRATTORIA ALFREDO Pizza margarita 3 x 300 g",
+    "precio": 3.49,
+    "precioSocio": 2.95,
+    "precioAnterior": 3.49,
+    "precioPorKg": 3.28,
+    "descuentoPct": 15,
+    "ahorro": 0.54,
+    "unidad": "pack",
+    "tag": "carbo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fcd60db0",
@@ -3930,7 +4045,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_9d820309",
@@ -3953,7 +4068,7 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a728f203",
@@ -3974,9 +4089,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_69596501",
@@ -3991,15 +4106,15 @@
     "descuentoPct": 15,
     "ahorro": 0.4,
     "unidad": "ud",
-    "tag": "verdura",
+    "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a738a657",
@@ -4022,7 +4137,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_23cde3d2",
@@ -4045,7 +4160,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_8abbdd57",
@@ -4068,7 +4183,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_34999f01",
@@ -4091,7 +4206,7 @@
     "estadoVigencia": "activa",
     "pagina": 57,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f345671f",
@@ -4114,7 +4229,7 @@
     "estadoVigencia": "activa",
     "pagina": 57,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8f4463c1",
@@ -4137,7 +4252,30 @@
     "estadoVigencia": "activa",
     "pagina": 57,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_155a799e",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FERRERO Ferrero Collection 172 g",
+    "precio": 9.49,
+    "precioSocio": 8.19,
+    "precioAnterior": 9.49,
+    "precioPorKg": 47.62,
+    "descuentoPct": 14,
+    "ahorro": 1.3,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 43,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_608591f2",
@@ -4160,30 +4298,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_06b05437",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "OCEAN SEA Preparado de marisco 685 g",
-    "precio": 7.1,
-    "precioSocio": 6.19,
-    "precioAnterior": 7.1,
-    "precioPorKg": 9.04,
-    "descuentoPct": 13,
-    "ahorro": 0.91,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_089f347a",
@@ -4204,9 +4319,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_92a71956",
@@ -4229,7 +4344,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_e422c205",
@@ -4252,7 +4367,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_9e3ba30a",
@@ -4275,7 +4390,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_840a4c46",
@@ -4298,7 +4413,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_6d2a06f3",
@@ -4321,7 +4436,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ef38ad3f",
@@ -4344,7 +4459,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ff18dcab",
@@ -4367,7 +4482,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_a0f4ce3f",
@@ -4390,30 +4505,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_0a18dd0f",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Sepia limpia Aprox. 300 g",
-    "precio": 4.89,
-    "precioSocio": 4.28,
-    "precioAnterior": 4.89,
-    "precioPorKg": 14.25,
-    "descuentoPct": 12,
-    "ahorro": 0.61,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ff95c3a2",
@@ -4436,7 +4528,30 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_b7b78b9f",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Caqui a granel kg",
+    "precio": 1.99,
+    "precioSocio": 1.75,
+    "precioAnterior": 1.99,
+    "precioPorKg": 1.75,
+    "descuentoPct": 12,
+    "ahorro": 0.24,
+    "unidad": "kg",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_42d135a4",
@@ -4457,9 +4572,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 3,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 5,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_276f91ba",
@@ -4480,9 +4595,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_32a72af5",
@@ -4505,7 +4620,7 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f2073af5",
@@ -4528,7 +4643,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5a41122f",
@@ -4551,7 +4666,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_08962a6f",
@@ -4574,7 +4689,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_415bc6ca",
@@ -4582,12 +4697,12 @@
     "super": "Lidl",
     "supermercado": "Lidl",
     "producto": "Cecina ahumada 90 g",
-    "precio": 4.48,
+    "precio": 4.49,
     "precioSocio": 3.99,
-    "precioAnterior": 4.48,
-    "precioPorKg": 44.33,
+    "precioAnterior": 4.49,
+    "precioPorKg": 44.3,
     "descuentoPct": 11,
-    "ahorro": 0.49,
+    "ahorro": 0.5,
     "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
@@ -4595,9 +4710,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e5d77e8d",
@@ -4620,7 +4735,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_1620d08d",
@@ -4643,30 +4758,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_1cf67fab",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "OCEAN SEA Gambón salvaje 2 kg",
-    "precio": 20.99,
-    "precioSocio": 18.99,
-    "precioAnterior": 20.99,
-    "precioPorKg": 9.5,
-    "descuentoPct": 10,
-    "ahorro": 2.0,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ffe92f1a",
@@ -4689,7 +4781,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_38d49c39",
@@ -4712,7 +4804,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0380c7d2",
@@ -4735,7 +4827,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8f9f6fe4",
@@ -4758,7 +4850,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1b626b76",
@@ -4781,20 +4873,20 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_55950ce7",
+    "id": "ES_Lidl_2365419e",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "Solomillo de cerdo marinado bipack Aprox. 1,3 kg",
-    "precio": 6.9,
-    "precioSocio": 6.21,
-    "precioAnterior": 6.9,
-    "precioPorKg": 4.78,
+    "producto": "Estofado de vacuno aprox. 500 g",
+    "precio": 7.78,
+    "precioSocio": 6.99,
+    "precioAnterior": 7.78,
+    "precioPorKg": 13.98,
     "descuentoPct": 10,
-    "ahorro": 0.69,
+    "ahorro": 0.79,
     "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
@@ -4802,9 +4894,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 29,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_95ed35e4",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Lomo de cerdo adobado aprox. 800 g",
+    "precio": 5.21,
+    "precioSocio": 4.69,
+    "precioAnterior": 5.21,
+    "precioPorKg": 5.86,
+    "descuentoPct": 10,
+    "ahorro": 0.52,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_dea89ab4",
@@ -4827,7 +4942,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bb2be891",
@@ -4848,9 +4963,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_f9c82e45",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "ALESTO Almendras con cáscara 400 g",
+    "precio": 4.99,
+    "precioSocio": 4.49,
+    "precioAnterior": 4.99,
+    "precioPorKg": 11.23,
+    "descuentoPct": 10,
+    "ahorro": 0.5,
+    "unidad": "ud",
+    "tag": "lacteo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_5dce8f83",
@@ -4873,7 +5011,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_de06b167",
@@ -4896,7 +5034,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_34b0ec9d",
@@ -4919,18 +5057,18 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_f54ab0df",
+    "id": "ES_Lidl_20217529",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "FAVORINA Figuras de Navidad de chocolate 100 g",
+    "producto": "ALESTO SELECTION Higos 400 g",
     "precio": 1.99,
     "precioSocio": 1.79,
     "precioAnterior": 1.99,
-    "precioPorKg": 17.9,
+    "precioPorKg": 4.48,
     "descuentoPct": 10,
     "ahorro": 0.2,
     "unidad": "ud",
@@ -4940,55 +5078,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_769e9caf",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Turrón crujiente chocolate clásico 250 g",
-    "precio": 2.09,
-    "precioSocio": 1.89,
-    "precioAnterior": 2.09,
-    "precioPorKg": 7.56,
-    "descuentoPct": 10,
-    "ahorro": 0.2,
-    "unidad": "ud",
-    "tag": "otro",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_34bd5d6f",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Chocolatinas en malla 70 g",
-    "precio": 0.99,
-    "precioSocio": 0.89,
-    "precioAnterior": 0.99,
-    "precioPorKg": 12.7,
-    "descuentoPct": 10,
-    "ahorro": 0.1,
-    "unidad": "ud",
-    "tag": "otro",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_a3eaa28a",
@@ -5011,7 +5103,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_dbd82359",
@@ -5034,7 +5126,7 @@
     "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_41e2ece5",
@@ -5057,7 +5149,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_80da0e78",
@@ -5080,7 +5172,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d2d1c1c6",
@@ -5103,7 +5195,7 @@
     "estadoVigencia": "activa",
     "pagina": 53,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_750cffe5",
@@ -5126,30 +5218,30 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_506e7def",
+    "id": "ES_Lidl_afe7ae0c",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "FAUSTINO VII Vino tinto joven 75 cl",
+    "producto": "CAMPO VIEJO Vino tinto crianza 75 cl",
     "precio": 4.35,
     "precioSocio": 3.99,
     "precioAnterior": 4.35,
-    "precioPorKg": 5.32,
+    "precioPorKg": 5.69,
     "descuentoPct": 8,
     "ahorro": 0.36,
     "unidad": "ud",
     "tag": "otro",
-    "folleto": "30/11/26-6/12/26",
-    "validez": "Del 2026-11-30 al 2026-12-06",
-    "fechaInicio": "2026-11-30",
-    "fechaFin": "2026-12-06",
-    "estadoVigencia": "activa",
-    "pagina": 45,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0df3c4b0",
@@ -5172,7 +5264,7 @@
     "estadoVigencia": "activa",
     "pagina": 51,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_5ca9ba1a",
@@ -5195,7 +5287,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_976bb2a5",
@@ -5218,7 +5310,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f61f7efa",
@@ -5241,7 +5333,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fd7143d7",
@@ -5264,7 +5356,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_3794aa9c",
@@ -5287,7 +5379,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b9716222",
@@ -5308,9 +5400,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_df764240",
@@ -5333,7 +5425,7 @@
     "estadoVigencia": "activa",
     "pagina": 51,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_80fbbc11",
@@ -5356,7 +5448,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_11c7e79c",
@@ -5379,7 +5471,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6e6d88e5",
@@ -5402,30 +5494,7 @@
     "estadoVigencia": "activa",
     "pagina": 53,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_20fe98ac",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Nécora cocida 4/6 u. 500 g",
-    "precio": 7.99,
-    "precioSocio": 7.69,
-    "precioAnterior": 7.99,
-    "precioPorKg": 15.38,
-    "descuentoPct": 4,
-    "ahorro": 0.3,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_dd8074fa",
@@ -5448,7 +5517,7 @@
     "estadoVigencia": "activa",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_474ec2ac",
@@ -5471,7 +5540,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0f8674eb",
@@ -5492,9 +5561,32 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
+    "pagina": 45,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_82340692",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FERRERO Ferrero Prestige 246 g",
+    "precio": 11.49,
+    "precioSocio": 11.15,
+    "precioAnterior": 11.49,
+    "precioPorKg": 45.33,
+    "descuentoPct": 3,
+    "ahorro": 0.34,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
     "pagina": 43,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1f9e26a4",
@@ -5517,7 +5609,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8346737c",
@@ -5540,7 +5632,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_12dcd622",
@@ -5563,30 +5655,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_e15ea9e8",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Percebe cocido 400 g",
-    "precio": 9.99,
-    "precioSocio": 9.79,
-    "precioAnterior": 9.99,
-    "precioPorKg": 24.48,
-    "descuentoPct": 2,
-    "ahorro": 0.2,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 23,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_df500d26",
@@ -5609,7 +5678,7 @@
     "estadoVigencia": "activa",
     "pagina": 53,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ae24bf5d",
@@ -5632,7 +5701,7 @@
     "estadoVigencia": "activa",
     "pagina": 51,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_4fb730f0",
@@ -5654,8 +5723,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_a001d010",
@@ -5678,7 +5747,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_94b657d6",
@@ -5700,8 +5769,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_aca4fff0",
@@ -5723,8 +5792,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_363c04fe",
@@ -5746,8 +5815,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b3585493",
@@ -5769,8 +5838,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_101ba88f",
@@ -5793,14 +5862,37 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_afb59ee1",
+    "id": "ES_Lidl_dbe4878c",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "FAVORINA Mini panettone 100 g",
+    "producto": "Plátano de Canarias a granel kg",
+    "precio": 1.39,
+    "precioSocio": 1.39,
+    "precioAnterior": null,
+    "precioPorKg": 1.39,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "kg",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_b004cfa5",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FAVORINA Mini panettone clásico o con trozos de chocolate 100 g",
     "precio": 1.39,
     "precioSocio": 1.39,
     "precioAnterior": null,
@@ -5814,16 +5906,16 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_50e9d566",
+    "id": "ES_Lidl_91f2422f",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "FAVORINA Turrón de cacahuete 200 g",
+    "producto": "FAVORINA Turrón de cacahuete duro o blando 200 g",
     "precio": 1.45,
     "precioSocio": 1.45,
     "precioAnterior": null,
@@ -5831,15 +5923,15 @@
     "descuentoPct": 0,
     "ahorro": 0.0,
     "unidad": "ud",
-    "tag": "carbo",
+    "tag": "otro",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9429d0af",
@@ -5862,7 +5954,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2f4ce492",
@@ -5885,7 +5977,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e12711f1",
@@ -5906,9 +5998,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_4acf6f8b",
@@ -5929,9 +6021,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_bc719021",
@@ -5953,8 +6045,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_1bb1c71e",
@@ -5976,8 +6068,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_460e5a74",
@@ -6000,7 +6092,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_9f080be0",
@@ -6022,8 +6114,31 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_3bb93d6b",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Mandarina kg",
+    "precio": 1.65,
+    "precioSocio": 1.65,
+    "precioAnterior": null,
+    "precioPorKg": 1.65,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "kg",
+    "tag": "verdura",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_55b874f7",
@@ -6044,9 +6159,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_8665c0a9",
@@ -6068,8 +6183,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e17ffe38",
@@ -6092,7 +6207,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_91c98d1b",
@@ -6115,30 +6230,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_b8ce372e",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Jamón cocido 150 g",
-    "precio": 1.89,
-    "precioSocio": 1.89,
-    "precioAnterior": null,
-    "precioPorKg": 12.6,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "proteina",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_ee1a5392",
@@ -6160,8 +6252,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_225c772f",
@@ -6182,9 +6274,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_616fdbf5",
@@ -6206,8 +6298,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c98727c6",
@@ -6230,7 +6322,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_354be669",
@@ -6253,7 +6345,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ae81012a",
@@ -6276,7 +6368,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_f7897013",
@@ -6299,14 +6391,14 @@
     "estadoVigencia": "activa",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_209415c4",
+    "id": "ES_Lidl_83e59d63",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "FAVORINA Gofres navideños 185 g",
+    "producto": "FAVORINA Gofres navideños manzana y canela, coco o speculoos 185 g",
     "precio": 1.99,
     "precioSocio": 1.99,
     "precioAnterior": null,
@@ -6320,9 +6412,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_d36769e4",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FAVORINA Turrón de tres chocolates 150 g",
+    "precio": 1.99,
+    "precioSocio": 1.99,
+    "precioAnterior": null,
+    "precioPorKg": 13.67,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_abb40a06",
@@ -6337,38 +6452,84 @@
     "descuentoPct": 0,
     "ahorro": 0.0,
     "unidad": "ud",
-    "tag": "carbo",
+    "tag": "verdura",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_ff4cbb3d",
+    "id": "ES_Lidl_e38f86b9",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "ARGUS Cerveza suave 6 x 25 cl",
+    "producto": "FAVORINA Turrón de chocolate blanco con limón y jengibre 150 g",
     "precio": 1.99,
     "precioSocio": 1.99,
     "precioAnterior": null,
-    "precioPorKg": 1.33,
+    "precioPorKg": 13.27,
     "descuentoPct": 0,
     "ahorro": 0.0,
-    "unidad": "pack",
+    "unidad": "ud",
     "tag": "otro",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 17,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_814ee6b6",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "SNACK DAY Chips sabor miel picante 150 g",
+    "precio": 1.99,
+    "precioSocio": 1.99,
+    "precioAnterior": null,
+    "precioPorKg": 13.27,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "carbo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_89e0a8ec",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "SNACK DAY Chips sabor trufa 150 g",
+    "precio": 1.99,
+    "precioSocio": 1.99,
+    "precioAnterior": null,
+    "precioPorKg": 13.27,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "carbo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1f16bc3c",
@@ -6389,9 +6550,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_4701b479",
@@ -6414,7 +6575,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_bf0cbb48",
@@ -6437,30 +6598,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_d36769e4",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Turrón de tres chocolates 150 g",
-    "precio": 2.05,
-    "precioSocio": 2.05,
-    "precioAnterior": null,
-    "precioPorKg": 13.67,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "carbo",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_f9a5036c",
@@ -6482,31 +6620,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_ebfa1e87",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Turrón crujiente de chocolate con galleta 250 g",
-    "precio": 2.09,
-    "precioSocio": 2.09,
-    "precioAnterior": null,
-    "precioPorKg": 8.36,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "carbo",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_c52c9a29",
@@ -6529,7 +6644,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9b5113ac",
@@ -6552,7 +6667,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_436daa34",
@@ -6575,7 +6690,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_374fc016",
@@ -6598,7 +6713,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_1f41e674",
@@ -6621,7 +6736,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0453cceb",
@@ -6644,7 +6759,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_20704ba0",
@@ -6667,7 +6782,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_369b8186",
@@ -6684,13 +6799,13 @@
     "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_9eee85cf",
@@ -6713,7 +6828,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a8b3d753",
@@ -6736,7 +6851,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d6ce737c",
@@ -6757,9 +6872,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_64ad82dd",
@@ -6781,8 +6896,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_e8597ef8",
@@ -6804,8 +6919,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_8de08b72",
@@ -6827,8 +6942,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9477d793",
@@ -6851,7 +6966,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_849cf1af",
@@ -6874,7 +6989,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_aa607c83",
@@ -6897,7 +7012,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_3d12b6ba",
@@ -6920,7 +7035,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0d4b1116",
@@ -6943,7 +7058,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0b73bdbe",
@@ -6964,9 +7079,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6db5d1d3",
@@ -6987,9 +7102,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b10e529a",
@@ -7011,8 +7126,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c54dadbf",
@@ -7035,7 +7150,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c420ff54",
@@ -7056,9 +7171,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d498a94b",
@@ -7079,9 +7194,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_7f00a886",
@@ -7098,13 +7213,13 @@
     "unidad": "ud",
     "tag": "lacteo",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_41174a76",
@@ -7127,7 +7242,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_c9e5dc15",
@@ -7149,8 +7264,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b19d49c6",
@@ -7173,7 +7288,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fde81bc8",
@@ -7196,7 +7311,7 @@
     "estadoVigencia": "activa",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_058d22e2",
@@ -7219,7 +7334,7 @@
     "estadoVigencia": "proxima",
     "pagina": 32,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_bad11848",
@@ -7241,8 +7356,31 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_912bb3ef",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Patata 3 kg",
+    "precio": 2.79,
+    "precioSocio": 2.79,
+    "precioAnterior": null,
+    "precioPorKg": 0.93,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "carbo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_3c5b315e",
@@ -7263,9 +7401,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a1998f76",
@@ -7286,32 +7424,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_e38f86b9",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Turrón de chocolate blanco con limón y jengibre 150 g",
-    "precio": 2.79,
-    "precioSocio": 2.79,
-    "precioAnterior": null,
-    "precioPorKg": 18.6,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "otro",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 15,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2686835d",
@@ -7332,9 +7447,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 15,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 17,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_ebfa1e87",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FAVORINA Turrón crujiente de chocolate con galleta 250 g",
+    "precio": 2.79,
+    "precioSocio": 2.79,
+    "precioAnterior": null,
+    "precioPorKg": 11.16,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "carbo",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 17,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0a4cfdba",
@@ -7357,7 +7495,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2bd7b28e",
@@ -7380,7 +7518,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fffa2a3a",
@@ -7403,7 +7541,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_66fde7aa",
@@ -7424,16 +7562,16 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_72c55ebf",
+    "id": "ES_Lidl_9061f3a4",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "DELUXE Soufflé de chocolate blanco 200 g",
+    "producto": "DELUXE Souffle de chocolate blanco 200 g",
     "precio": 2.99,
     "precioSocio": 2.99,
     "precioAnterior": null,
@@ -7447,9 +7585,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_353cb287",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "ALESTO Nuez natural 500 g",
+    "precio": 2.99,
+    "precioSocio": 2.99,
+    "precioAnterior": null,
+    "precioPorKg": 5.98,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_dc508692",
@@ -7470,9 +7631,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_7750565d",
@@ -7493,9 +7654,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_e82a5a4a",
@@ -7518,7 +7679,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_cbd5d4fb",
@@ -7540,8 +7701,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_eb57cc84",
@@ -7562,9 +7723,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_c121e92c",
@@ -7587,7 +7748,7 @@
     "estadoVigencia": "proxima",
     "pagina": 34,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_28b8ebc6",
@@ -7610,30 +7771,30 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_cc14b0c5",
+    "id": "ES_Lidl_ad8b3d54",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "ARGUS Cerveza sin alcohol 12 x 33 cl",
-    "precio": 3.48,
-    "precioSocio": 3.48,
+    "producto": "HACHÓN Vino blanco Sauvignon 75 cl",
+    "precio": 3.35,
+    "precioSocio": 3.35,
     "precioAnterior": null,
-    "precioPorKg": 0.88,
+    "precioPorKg": 4.47,
     "descuentoPct": 0,
     "ahorro": 0.0,
-    "unidad": "pack",
+    "unidad": "ud",
     "tag": "otro",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_68693d31",
@@ -7656,30 +7817,7 @@
     "estadoVigencia": "activa",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_c91519e4",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "Aguacate 700 g",
-    "precio": 3.49,
-    "precioSocio": 3.49,
-    "precioAnterior": null,
-    "precioPorKg": 4.99,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "verdura",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_2bc8443b",
@@ -7700,16 +7838,16 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5022454e",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "DELUXE Queso de cabra Con pistacho y avellanas 2 x 80 g",
+    "producto": "DELUXE Queso de cabra con pistacho y avellanas 2 x 80 g",
     "precio": 3.49,
     "precioSocio": 3.49,
     "precioAnterior": null,
@@ -7719,13 +7857,13 @@
     "unidad": "ud",
     "tag": "lacteo",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 31,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 33,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_990eb14c",
@@ -7746,9 +7884,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b8f119e7",
@@ -7771,7 +7909,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6c97ef9b",
@@ -7794,7 +7932,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a8e91638",
@@ -7815,9 +7953,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 1,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 3,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_93dd0cbb",
@@ -7839,8 +7977,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_90174ddf",
@@ -7863,7 +8001,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_edc987bb",
@@ -7885,8 +8023,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_139b4c33",
@@ -7909,7 +8047,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_3762a84f",
@@ -7924,15 +8062,15 @@
     "descuentoPct": 0,
     "ahorro": 0.0,
     "unidad": "ud",
-    "tag": "carbo",
+    "tag": "otro",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_71227582",
@@ -7947,15 +8085,15 @@
     "descuentoPct": 0,
     "ahorro": 0.0,
     "unidad": "ud",
-    "tag": "carbo",
+    "tag": "otro",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_b4d75fae",
@@ -7978,7 +8116,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_58671f15",
@@ -8001,7 +8139,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_4cc84cbe",
@@ -8024,7 +8162,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_2f3e43c6",
@@ -8047,7 +8185,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_dbc87ff9",
@@ -8070,7 +8208,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_17bd56dd",
@@ -8093,7 +8231,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_47b10477",
@@ -8113,10 +8251,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_b4024a96",
@@ -8136,10 +8274,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_dccd589c",
@@ -8162,33 +8300,10 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_a98dddff",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "ARGUS Shandy 12 x 33 cl",
-    "precio": 4.2,
-    "precioSocio": 4.2,
-    "precioAnterior": null,
-    "precioPorKg": 1.06,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "pack",
-    "tag": "otro",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 21,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_82002a7b",
+    "id": "ES_Lidl_38c32ddc",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
@@ -8199,39 +8314,16 @@
     "precioPorKg": 5.05,
     "descuentoPct": 0,
     "ahorro": 0.0,
-    "unidad": "kg",
+    "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_afe7ae0c",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "CAMPO VIEJO Vino tinto crianza 75 cl",
-    "precio": 4.35,
-    "precioSocio": 4.35,
-    "precioAnterior": null,
-    "precioPorKg": 5.69,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "otro",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a9fe2f5d",
@@ -8254,7 +8346,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ea3ae331",
@@ -8277,7 +8369,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_52c1c61b",
@@ -8298,9 +8390,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_3936bb5c",
@@ -8323,7 +8415,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_351cac16",
@@ -8346,7 +8438,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_5b26d971",
@@ -8368,8 +8460,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d7f7b242",
@@ -8390,9 +8482,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 11,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 13,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_2c05f7a4",
@@ -8415,7 +8507,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_70226178",
@@ -8438,7 +8530,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_b999fa7c",
@@ -8460,8 +8552,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_03a634fd",
@@ -8484,7 +8576,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fc1c68a4",
@@ -8507,7 +8599,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_31211629",
@@ -8530,7 +8622,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_73f26631",
@@ -8553,7 +8645,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_72e8e492",
@@ -8576,7 +8668,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_775ce472",
@@ -8599,14 +8691,14 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_290ad760",
+    "id": "ES_Lidl_d66ee0cf",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "DELUXE Carrilleras 380 g",
+    "producto": "DELUXE Carrilleras 2 variedades: con ciruelas pasas o con setas 380 g",
     "precio": 4.99,
     "precioSocio": 4.99,
     "precioAnterior": null,
@@ -8620,9 +8712,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1525f71b",
@@ -8643,9 +8735,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_225c8c7f",
@@ -8668,7 +8760,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_5721492f",
@@ -8691,7 +8783,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_cd09bb1b",
@@ -8713,8 +8805,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_9abfaff8",
@@ -8737,7 +8829,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_53cdc196",
@@ -8759,15 +8851,15 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_44d01a90",
+    "id": "ES_Lidl_eaf91539",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "DELUXE Mini brazo de turrón 325 g",
+    "producto": "DELUXE Mini brazo de turron 325 g",
     "precio": 5.49,
     "precioSocio": 5.49,
     "precioAnterior": null,
@@ -8781,9 +8873,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_fce07019",
@@ -8800,13 +8892,13 @@
     "unidad": "ud",
     "tag": "lacteo",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_38efde39",
@@ -8829,7 +8921,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_bcc05479",
@@ -8852,7 +8944,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5b0cd899",
@@ -8875,7 +8967,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_87208476",
@@ -8897,8 +8989,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 4,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_773d6e66",
@@ -8920,8 +9012,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 9,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ff879ad5",
@@ -8944,7 +9036,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a5b465dc",
@@ -8967,7 +9059,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c9f934f3",
@@ -8988,9 +9080,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 17,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 19,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6a2080e4",
@@ -9011,9 +9103,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_1424d4f8",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "EL ALMENDRO Turrón 250 g",
+    "precio": 5.99,
+    "precioSocio": 5.99,
+    "precioAnterior": null,
+    "precioPorKg": 23.96,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 43,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_ff80ed93",
@@ -9036,7 +9151,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_96475526",
@@ -9059,7 +9174,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_c52564d0",
@@ -9082,7 +9197,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e44e2512",
@@ -9105,7 +9220,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_525bf6f1",
@@ -9128,7 +9243,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_0e1c316e",
@@ -9151,7 +9266,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_6eb564e2",
@@ -9174,7 +9289,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_7f65df0f",
@@ -9196,8 +9311,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_5ff9647f",
@@ -9220,7 +9335,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_2200d330",
@@ -9242,8 +9357,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 9,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_995d4fd9",
@@ -9264,9 +9379,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1ade2738",
@@ -9289,7 +9404,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9cbe1c1c",
@@ -9312,7 +9427,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c5eeecfa",
@@ -9335,7 +9450,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1badc39e",
@@ -9356,9 +9471,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ef47090f",
@@ -9379,9 +9494,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_47ad5910",
@@ -9402,9 +9517,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_628ddd53",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "OLISONE Aceite de oliva primera cosecha virgen extra 500 ml",
+    "precio": 6.99,
+    "precioSocio": 6.99,
+    "precioAnterior": null,
+    "precioPorKg": 13.98,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 37,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_52bdfda8",
@@ -9421,13 +9559,13 @@
     "unidad": "ud",
     "tag": "verdura",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_36806a9f",
@@ -9450,7 +9588,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8db3cdbf",
@@ -9471,9 +9609,78 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 15,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 17,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_5ea77e69",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FERRERO Árbol de Ferrero Collection 129 g",
+    "precio": 7.49,
+    "precioSocio": 7.49,
+    "precioAnterior": null,
+    "precioPorKg": 58.06,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 43,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_0ad8a78f",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FERRERO Mon Chéri 126 g",
+    "precio": 7.49,
+    "precioSocio": 7.49,
+    "precioAnterior": null,
+    "precioPorKg": 59.44,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 43,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_dae0c1ee",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FERRERO Raffaello 120 g",
+    "precio": 7.49,
+    "precioSocio": 7.49,
+    "precioAnterior": null,
+    "precioPorKg": 62.42,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 43,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_af8dcec9",
@@ -9494,9 +9701,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 43,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 45,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_62a1a9f7",
@@ -9518,8 +9725,8 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_e3cd32c1",
@@ -9542,7 +9749,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_c48c1b4e",
@@ -9564,8 +9771,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 9,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e02ba638",
@@ -9582,13 +9789,13 @@
     "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 35,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_c0ce87c6",
@@ -9611,7 +9818,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_90fe1a11",
@@ -9633,8 +9840,8 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_63a3433d",
@@ -9657,7 +9864,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8777e0a0",
@@ -9680,7 +9887,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_766a3399",
@@ -9703,7 +9910,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_04cd1372",
@@ -9726,7 +9933,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_28440030",
@@ -9749,7 +9956,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b7532d6c",
@@ -9772,7 +9979,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a8e6e3dc",
@@ -9795,7 +10002,7 @@
     "estadoVigencia": "activa",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_656074ac",
@@ -9818,7 +10025,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_87d58480",
@@ -9839,9 +10046,32 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_1eefb4f7",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "FAVORINA Marrón glacé 300 g",
+    "precio": 7.99,
+    "precioSocio": 7.99,
+    "precioAnterior": null,
+    "precioPorKg": 26.63,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "otro",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 15,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_48c58323",
@@ -9863,11 +10093,11 @@
     "fechaFin": "2026-12-15",
     "estadoVigencia": "proxima",
     "pagina": 9,
-    "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_66db1aae",
+    "id": "ES_Lidl_d4391a5a",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
@@ -9878,16 +10108,16 @@
     "precioPorKg": null,
     "descuentoPct": 0,
     "ahorro": 0.0,
-    "unidad": "kg",
+    "unidad": "ud",
     "tag": "proteina",
     "folleto": "7/12/26-13/12/26",
     "validez": "Del 2026-12-07 al 2026-12-13",
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 29,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 31,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_0e33a3b7",
@@ -9910,7 +10140,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ed483ffa",
@@ -9933,7 +10163,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_e6483092",
@@ -9956,7 +10186,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b1c13735",
@@ -9977,32 +10207,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
-  },
-  {
-    "id": "ES_Lidl_33040e90",
-    "region": "ES",
-    "super": "Lidl",
-    "supermercado": "Lidl",
-    "producto": "FAVORINA Marrón glacé 800 g",
-    "precio": 8.99,
-    "precioSocio": 8.99,
-    "precioAnterior": null,
-    "precioPorKg": 11.24,
-    "descuentoPct": 0,
-    "ahorro": 0.0,
-    "unidad": "ud",
-    "tag": "carbo",
-    "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-07 al 2026-12-13",
-    "fechaInicio": "2026-12-07",
-    "fechaFin": "2026-12-13",
-    "estadoVigencia": "proxima",
-    "pagina": 13,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b53fd09e",
@@ -10023,9 +10230,9 @@
     "fechaInicio": "2026-12-11",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_56b6ba83",
@@ -10048,7 +10255,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9c8e1e7a",
@@ -10071,7 +10278,7 @@
     "estadoVigencia": "activa",
     "pagina": 25,
     "modelo": "groq:openai/gpt-oss-20b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_24ae66c6",
@@ -10094,7 +10301,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_d67289c3",
@@ -10117,7 +10324,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_7dff5381",
@@ -10140,14 +10347,14 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
-    "id": "ES_Lidl_8323ddbb",
+    "id": "ES_Lidl_97af5acf",
     "region": "ES",
     "super": "Lidl",
     "supermercado": "Lidl",
-    "producto": "DELUXE Gambón salvaje 800 g",
+    "producto": "DELUXE Gambón salvaje 10/20 piezas 800 g",
     "precio": 9.99,
     "precioSocio": 9.99,
     "precioAnterior": null,
@@ -10161,9 +10368,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 7,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b4f596af",
@@ -10180,13 +10387,13 @@
     "unidad": "ud",
     "tag": "otro",
     "folleto": "7/12/26-13/12/26",
-    "validez": "Del 2026-12-11 al 2026-12-13",
-    "fechaInicio": "2026-12-11",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 39,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 41,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_be2bee8b",
@@ -10209,7 +10416,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_8b77b042",
@@ -10230,9 +10437,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 37,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 39,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_a5dd02d2",
@@ -10253,9 +10460,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 43,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 45,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_da92a01d",
@@ -10278,7 +10485,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_15c04c43",
@@ -10301,7 +10508,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Aldi_89c61192",
@@ -10321,10 +10528,10 @@
     "validez": "Del 2026-12-05 al 2026-12-08",
     "fechaInicio": "2026-12-05",
     "fechaFin": "2026-12-08",
-    "estadoVigencia": "proxima",
+    "estadoVigencia": "activa",
     "pagina": 42,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_ab1921c4",
@@ -10347,7 +10554,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_46e731e5",
@@ -10370,7 +10577,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_62b5e10c",
@@ -10393,7 +10600,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_52455c47",
@@ -10416,7 +10623,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_9e44b908",
@@ -10439,7 +10646,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_1f47ff80",
@@ -10460,9 +10667,9 @@
     "fechaInicio": "2026-12-07",
     "fechaFin": "2026-12-13",
     "estadoVigencia": "proxima",
-    "pagina": 43,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "pagina": 45,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_DIA_2a54f300",
@@ -10484,8 +10691,31 @@
     "fechaFin": "2026-12-08",
     "estadoVigencia": "activa",
     "pagina": 9,
+    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_ad4cbfdf",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "DELUXE Jamoncito de cochinillo aprox. 650 g",
+    "precio": 17.29,
+    "precioSocio": 17.29,
+    "precioAnterior": null,
+    "precioPorKg": 26.6,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-11 al 2026-12-13",
+    "fechaInicio": "2026-12-11",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_35229f46",
@@ -10508,7 +10738,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "groq:openai/gpt-oss-120b (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
   },
   {
     "id": "ES_Lidl_b7eba5d9",
@@ -10531,6 +10761,29 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-04"
+    "actualizado": "2026-12-05"
+  },
+  {
+    "id": "ES_Lidl_9908b5bd",
+    "region": "ES",
+    "super": "Lidl",
+    "supermercado": "Lidl",
+    "producto": "Paleta entera para asar aprox. 7 kg",
+    "precio": 30.73,
+    "precioSocio": 30.73,
+    "precioAnterior": null,
+    "precioPorKg": 4.39,
+    "descuentoPct": 0,
+    "ahorro": 0.0,
+    "unidad": "ud",
+    "tag": "proteina",
+    "folleto": "7/12/26-13/12/26",
+    "validez": "Del 2026-12-07 al 2026-12-13",
+    "fechaInicio": "2026-12-07",
+    "fechaFin": "2026-12-13",
+    "estadoVigencia": "proxima",
+    "pagina": 29,
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-05"
   }
 ]
