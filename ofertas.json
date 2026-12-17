@@ -20,7 +20,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1eaffeb5",
@@ -43,7 +43,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cb710634",
@@ -66,7 +66,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c49567e4",
@@ -89,7 +89,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_343dc713",
@@ -112,7 +112,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f8991723",
@@ -135,7 +135,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_02535566",
@@ -158,7 +158,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_356c5cfd",
@@ -181,7 +181,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b9f63fab",
@@ -204,7 +204,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6180e46b",
@@ -227,7 +227,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d629773e",
@@ -250,7 +250,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7a69cd1d",
@@ -273,7 +273,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_45b6d62f",
@@ -296,7 +296,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ae81012a",
@@ -319,7 +319,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_68693d31",
@@ -342,7 +342,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cc107be6",
@@ -365,7 +365,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_fa1ee6f9",
@@ -388,7 +388,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_acc89718",
@@ -411,7 +411,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4d4d6582",
@@ -434,7 +434,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9477d793",
@@ -457,7 +457,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1a6ebb3f",
@@ -480,7 +480,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e926ba13",
@@ -503,7 +503,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_00de5319",
@@ -526,7 +526,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_98a580bf",
@@ -549,7 +549,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f6bf3dc7",
@@ -572,7 +572,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_33592dbe",
@@ -595,7 +595,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_033ddcaf",
@@ -618,7 +618,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8ce221f5",
@@ -641,7 +641,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5822d921",
@@ -664,7 +664,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_719f802c",
@@ -687,7 +687,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6092f665",
@@ -710,7 +710,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_fef9ac76",
@@ -733,7 +733,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ea8cd890",
@@ -756,7 +756,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_aecf5ed5",
@@ -779,7 +779,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0df3c4b0",
@@ -802,7 +802,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a9bb20f5",
@@ -825,7 +825,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bb1306ba",
@@ -848,7 +848,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_74828ec2",
@@ -871,7 +871,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_27f2d821",
@@ -894,7 +894,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c3ad9d99",
@@ -917,7 +917,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_1c03fadb",
@@ -940,7 +940,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_cb5765c2",
@@ -963,7 +963,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2bad74b0",
@@ -986,7 +986,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_aa607c83",
@@ -1009,7 +1009,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_d9bfb9f8",
@@ -1032,7 +1032,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7ef4b3a3",
@@ -1055,7 +1055,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bb073a83",
@@ -1078,7 +1078,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5c488afa",
@@ -1101,7 +1101,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_bd13bb2d",
@@ -1124,7 +1124,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a7b766e4",
@@ -1147,7 +1147,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_23722e16",
@@ -1170,7 +1170,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_849cf1af",
@@ -1193,7 +1193,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8ba587be",
@@ -1216,7 +1216,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ef10b8a7",
@@ -1239,7 +1239,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_08a27fd6",
@@ -1262,7 +1262,7 @@
     "estadoVigencia": "proxima",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0c3127be",
@@ -1285,7 +1285,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1dc5b18b",
@@ -1308,7 +1308,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b2b7dc88",
@@ -1331,7 +1331,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d2ae5465",
@@ -1354,7 +1354,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_18c8e009",
@@ -1377,7 +1377,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_36ab8081",
@@ -1400,7 +1400,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8e90a4b2",
@@ -1423,7 +1423,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_712308ca",
@@ -1446,7 +1446,7 @@
     "estadoVigencia": "proxima",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b4f596af",
@@ -1469,7 +1469,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f932d988",
@@ -1492,7 +1492,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_c4bcfbc2",
@@ -1515,7 +1515,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_507beaf0",
@@ -1538,7 +1538,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6729472a",
@@ -1561,7 +1561,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4fde334a",
@@ -1584,7 +1584,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3ce7dc08",
@@ -1607,7 +1607,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1a5441fd",
@@ -1630,7 +1630,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_2d414757",
@@ -1653,7 +1653,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_f430bece",
@@ -1676,7 +1676,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cbfdb88b",
@@ -1699,7 +1699,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_d4ab08b2",
@@ -1722,7 +1722,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1114bf31",
@@ -1745,7 +1745,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b98b4242",
@@ -1768,7 +1768,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_c4adcb84",
@@ -1791,7 +1791,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_8be787f6",
@@ -1814,7 +1814,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3cd30dc0",
@@ -1837,7 +1837,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_18a5dc84",
@@ -1860,7 +1860,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_861daeea",
@@ -1883,7 +1883,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8feffb24",
@@ -1906,7 +1906,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3bf29a8a",
@@ -1929,7 +1929,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3fb33dba",
@@ -1952,7 +1952,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_6978e192",
@@ -1975,7 +1975,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_db28576f",
@@ -1998,7 +1998,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e3396e68",
@@ -2021,7 +2021,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_326f8e7a",
@@ -2044,7 +2044,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_299c27d3",
@@ -2067,7 +2067,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_b2e5e724",
@@ -2090,7 +2090,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ad8402c2",
@@ -2113,7 +2113,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9167f9ce",
@@ -2136,7 +2136,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2beb4f49",
@@ -2159,7 +2159,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7feb4710",
@@ -2182,7 +2182,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6ba908d1",
@@ -2205,7 +2205,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_52337525",
@@ -2228,7 +2228,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_86a7efa0",
@@ -2251,7 +2251,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c72a14bb",
@@ -2274,7 +2274,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_f44fb7dd",
@@ -2297,7 +2297,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5c368dfa",
@@ -2320,7 +2320,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_88fb9936",
@@ -2343,7 +2343,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_743c6e99",
@@ -2366,7 +2366,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a459b399",
@@ -2389,7 +2389,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_38d9f3fb",
@@ -2412,7 +2412,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_43733357",
@@ -2435,7 +2435,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9b936af5",
@@ -2458,7 +2458,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_237aaa86",
@@ -2481,7 +2481,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c09f4423",
@@ -2504,7 +2504,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_35417848",
@@ -2527,7 +2527,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_35a4fef6",
@@ -2549,8 +2549,8 @@
     "fechaFin": "2026-12-22",
     "estadoVigencia": "activa",
     "pagina": 11,
-    "modelo": "groq:openai/gpt-oss-120b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-120b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_98a42284",
@@ -2573,7 +2573,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f0585e4d",
@@ -2596,7 +2596,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_69d4e682",
@@ -2619,7 +2619,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2f4010a4",
@@ -2642,7 +2642,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_06364482",
@@ -2665,7 +2665,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ec439f63",
@@ -2688,7 +2688,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_24fca327",
@@ -2711,7 +2711,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_062f7ba3",
@@ -2734,7 +2734,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_061da6ff",
@@ -2757,7 +2757,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4347280f",
@@ -2780,7 +2780,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_eb818768",
@@ -2803,7 +2803,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f6140027",
@@ -2826,7 +2826,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cc54ce3b",
@@ -2849,7 +2849,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d412d0a2",
@@ -2872,7 +2872,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_42897b6a",
@@ -2895,7 +2895,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_28d55db3",
@@ -2918,7 +2918,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5022454e",
@@ -2941,7 +2941,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5f8ba7ff",
@@ -2964,7 +2964,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2d178f80",
@@ -2987,7 +2987,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_45fb2e16",
@@ -3010,7 +3010,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ed9213a1",
@@ -3033,7 +3033,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_1716c3df",
@@ -3056,7 +3056,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3368ccda",
@@ -3079,7 +3079,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f841cf3b",
@@ -3102,7 +3102,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_92178392",
@@ -3125,7 +3125,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_210d2852",
@@ -3148,7 +3148,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_92f5f423",
@@ -3171,7 +3171,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e03a18fb",
@@ -3194,7 +3194,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_eb2b058b",
@@ -3217,7 +3217,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_209415c4",
@@ -3240,7 +3240,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bef6483c",
@@ -3263,7 +3263,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c0a5690d",
@@ -3286,7 +3286,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_40e975bd",
@@ -3309,7 +3309,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_42498ce6",
@@ -3332,7 +3332,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_354be669",
@@ -3355,7 +3355,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_10fe1ffd",
@@ -3378,7 +3378,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1d028df2",
@@ -3401,7 +3401,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_524f9190",
@@ -3424,7 +3424,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_708de06f",
@@ -3447,7 +3447,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_7620b67f",
@@ -3470,7 +3470,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_78fff653",
@@ -3493,7 +3493,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e244e583",
@@ -3516,7 +3516,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_789cd895",
@@ -3539,7 +3539,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bae8a875",
@@ -3562,7 +3562,7 @@
     "estadoVigencia": "activa",
     "pagina": 45,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_de6bf08f",
@@ -3585,7 +3585,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_71227582",
@@ -3608,7 +3608,7 @@
     "estadoVigencia": "activa",
     "pagina": 47,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_81d3aadf",
@@ -3631,7 +3631,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9599ca35",
@@ -3654,7 +3654,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8859196c",
@@ -3677,7 +3677,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_86de373a",
@@ -3700,7 +3700,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_da2ee215",
@@ -3723,7 +3723,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a140a78a",
@@ -3746,7 +3746,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ef0c3c8d",
@@ -3769,7 +3769,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ffb650fc",
@@ -3792,7 +3792,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_497160a1",
@@ -3815,7 +3815,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9a551493",
@@ -3838,7 +3838,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ae95f91e",
@@ -3861,7 +3861,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4cf42892",
@@ -3884,7 +3884,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_36c830a4",
@@ -3907,7 +3907,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4d72defa",
@@ -3930,7 +3930,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_77b07a21",
@@ -3953,7 +3953,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_05358460",
@@ -3976,7 +3976,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_f562d2fc",
@@ -3999,7 +3999,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_18a365d9",
@@ -4022,7 +4022,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_9b97167f",
@@ -4045,7 +4045,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2bc0a933",
@@ -4068,7 +4068,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c21b17f7",
@@ -4091,7 +4091,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1319dbbb",
@@ -4114,7 +4114,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_94946603",
@@ -4137,7 +4137,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_da66b91b",
@@ -4160,7 +4160,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_606ec4a7",
@@ -4183,7 +4183,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ae24bf5d",
@@ -4206,7 +4206,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4563b361",
@@ -4229,7 +4229,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7f37b16f",
@@ -4252,7 +4252,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_003557d0",
@@ -4275,7 +4275,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4e03396d",
@@ -4298,7 +4298,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_cb2bddba",
@@ -4321,7 +4321,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9c7e1887",
@@ -4344,7 +4344,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_56c4f75d",
@@ -4367,7 +4367,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cc6176d8",
@@ -4390,7 +4390,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_52bdfda8",
@@ -4413,7 +4413,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_f09524e8",
@@ -4436,7 +4436,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7cddf967",
@@ -4459,7 +4459,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_97aa71a7",
@@ -4482,7 +4482,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f1dc3aa9",
@@ -4505,7 +4505,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d9c79be1",
@@ -4528,7 +4528,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a0b9a68b",
@@ -4551,7 +4551,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_81d7521f",
@@ -4574,7 +4574,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_74ebdab8",
@@ -4597,7 +4597,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1c10d756",
@@ -4620,7 +4620,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a5fb8d42",
@@ -4643,7 +4643,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0a856bff",
@@ -4666,7 +4666,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e38f5201",
@@ -4689,7 +4689,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_66a2bcc2",
@@ -4712,7 +4712,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d9187b9d",
@@ -4735,7 +4735,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4d332704",
@@ -4758,7 +4758,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_7f068420",
@@ -4781,7 +4781,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_96aa5a9c",
@@ -4804,7 +4804,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_82c077a3",
@@ -4827,7 +4827,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_3738306d",
@@ -4850,7 +4850,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_82ee14cd",
@@ -4873,7 +4873,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_236b8419",
@@ -4896,7 +4896,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d4cf9d4b",
@@ -4919,7 +4919,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_47ea0f2b",
@@ -4942,7 +4942,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_fc7caf8c",
@@ -4965,7 +4965,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_484c684e",
@@ -4988,7 +4988,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d99ea647",
@@ -5011,7 +5011,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_2883ae07",
@@ -5034,7 +5034,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6d9c1339",
@@ -5057,7 +5057,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_b4338d1b",
@@ -5080,7 +5080,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_c1443f6f",
@@ -5103,7 +5103,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_165ebae9",
@@ -5126,7 +5126,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_2af68866",
@@ -5149,7 +5149,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e777b11d",
@@ -5172,7 +5172,7 @@
     "estadoVigencia": "activa",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bdb10f0b",
@@ -5195,7 +5195,7 @@
     "estadoVigencia": "proxima",
     "pagina": 5,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_581f1fec",
@@ -5218,7 +5218,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2237927b",
@@ -5241,7 +5241,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8fc1fb1a",
@@ -5264,7 +5264,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_d1b1b26a",
@@ -5287,7 +5287,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_0314f15a",
@@ -5310,7 +5310,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_ec075cd4",
@@ -5333,7 +5333,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d8c8c39e",
@@ -5356,7 +5356,7 @@
     "estadoVigencia": "activa",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c253128a",
@@ -5379,7 +5379,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_832713c4",
@@ -5402,7 +5402,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_225c8c7f",
@@ -5425,7 +5425,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_e0d9ae0d",
@@ -5448,7 +5448,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_68cef9de",
@@ -5471,7 +5471,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ebc8f531",
@@ -5494,7 +5494,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d64785be",
@@ -5517,7 +5517,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_fde81bc8",
@@ -5540,7 +5540,7 @@
     "estadoVigencia": "activa",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bd281e58",
@@ -5563,7 +5563,7 @@
     "estadoVigencia": "activa",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5adec5d1",
@@ -5586,7 +5586,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_376a69a3",
@@ -5609,7 +5609,7 @@
     "estadoVigencia": "proxima",
     "pagina": 43,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_eca6a238",
@@ -5632,7 +5632,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_41cc17b8",
@@ -5655,7 +5655,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_94a321e7",
@@ -5678,7 +5678,7 @@
     "estadoVigencia": "proxima",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_4f5e73b5",
@@ -5701,7 +5701,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_32ea7133",
@@ -5724,7 +5724,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_52aa78f3",
@@ -5747,7 +5747,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_1ccb1581",
@@ -5770,7 +5770,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_860ceb42",
@@ -5793,7 +5793,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_673e7b05",
@@ -5816,7 +5816,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_489a8f86",
@@ -5839,7 +5839,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e5d11ac7",
@@ -5862,7 +5862,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_753563c1",
@@ -5885,7 +5885,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cbce4071",
@@ -5908,7 +5908,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_caf39e37",
@@ -5931,7 +5931,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_8b6505d8",
@@ -5954,7 +5954,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_65e51fea",
@@ -5977,7 +5977,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9ca5136d",
@@ -6000,7 +6000,7 @@
     "estadoVigencia": "activa",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_327719b8",
@@ -6023,7 +6023,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_2a7807cc",
@@ -6046,7 +6046,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_93b772fa",
@@ -6068,8 +6068,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d1216e4a",
@@ -6092,7 +6092,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_e37074e7",
@@ -6115,7 +6115,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_589ee0d2",
@@ -6137,8 +6137,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_38442368",
@@ -6161,7 +6161,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_030dcbef",
@@ -6184,7 +6184,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_8c621c84",
@@ -6207,7 +6207,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_d3dda9c8",
@@ -6229,8 +6229,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_064835b9",
@@ -6252,8 +6252,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_70a9a1f1",
@@ -6276,7 +6276,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_277ef87c",
@@ -6299,7 +6299,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_6096247e",
@@ -6322,7 +6322,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_5dbdc08d",
@@ -6345,7 +6345,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4acf6f8b",
@@ -6368,7 +6368,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f85f720e",
@@ -6391,7 +6391,7 @@
     "estadoVigencia": "proxima",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a372345c",
@@ -6414,7 +6414,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_19a9ff89",
@@ -6437,7 +6437,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_e9109392",
@@ -6460,7 +6460,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e8feb29c",
@@ -6483,7 +6483,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3ac939d3",
@@ -6506,7 +6506,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_5352d1ca",
@@ -6529,7 +6529,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_78d8717c",
@@ -6552,7 +6552,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ab774e6d",
@@ -6575,7 +6575,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_74204e18",
@@ -6598,7 +6598,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_68960470",
@@ -6621,7 +6621,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_33eb7b7e",
@@ -6644,7 +6644,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_30b6c537",
@@ -6667,7 +6667,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_01bbaa0a",
@@ -6690,7 +6690,7 @@
     "estadoVigencia": "proxima",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ce61e368",
@@ -6713,7 +6713,7 @@
     "estadoVigencia": "activa",
     "pagina": 3,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_176dcb16",
@@ -6735,8 +6735,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_2dbb81b1",
@@ -6758,8 +6758,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4ba7e332",
@@ -6782,7 +6782,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_93050576",
@@ -6805,7 +6805,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9437ec7e",
@@ -6828,7 +6828,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_13764b6c",
@@ -6851,7 +6851,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_36cc6dc7",
@@ -6874,7 +6874,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6d47f8f2",
@@ -6897,7 +6897,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_4f1f4e18",
@@ -6920,7 +6920,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_2daa573f",
@@ -6943,7 +6943,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_61088878",
@@ -6966,7 +6966,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_bc026024",
@@ -6989,7 +6989,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5b3a3916",
@@ -7012,7 +7012,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_11453c13",
@@ -7034,8 +7034,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_bbf6636d",
@@ -7058,7 +7058,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_72d49593",
@@ -7081,7 +7081,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_99ed5063",
@@ -7104,7 +7104,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a291325d",
@@ -7127,7 +7127,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a24540d2",
@@ -7150,7 +7150,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1da8cdda",
@@ -7173,7 +7173,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_43690071",
@@ -7196,7 +7196,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_dc46ab0c",
@@ -7218,8 +7218,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_12d89207",
@@ -7242,7 +7242,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a8ef4365",
@@ -7265,7 +7265,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_57483c00",
@@ -7288,7 +7288,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_322cab34",
@@ -7311,7 +7311,7 @@
     "estadoVigencia": "proxima",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5e709f0d",
@@ -7334,7 +7334,7 @@
     "estadoVigencia": "activa",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_799b6226",
@@ -7357,7 +7357,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_2b13e3ae",
@@ -7380,7 +7380,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_28e15f20",
@@ -7403,7 +7403,7 @@
     "estadoVigencia": "proxima",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_69c6ffa7",
@@ -7426,7 +7426,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6db5d1d3",
@@ -7449,7 +7449,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4bcf1f11",
@@ -7472,7 +7472,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a303dec3",
@@ -7495,7 +7495,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_dbd0cf7d",
@@ -7518,7 +7518,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_fb4da2e9",
@@ -7540,8 +7540,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_660835e4",
@@ -7564,7 +7564,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_d9ad3b9b",
@@ -7587,7 +7587,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_d0f6f38e",
@@ -7610,7 +7610,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_7c5f99a6",
@@ -7632,8 +7632,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_e563ece3",
@@ -7655,8 +7655,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_701f3211",
@@ -7678,8 +7678,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_659934b7",
@@ -7702,7 +7702,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_374fc016",
@@ -7725,7 +7725,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_9392711f",
@@ -7748,7 +7748,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_e2a1e4ff",
@@ -7771,7 +7771,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_de571137",
@@ -7794,7 +7794,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_df9e848e",
@@ -7817,7 +7817,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e5abcbc7",
@@ -7840,7 +7840,7 @@
     "estadoVigencia": "proxima",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_37429ded",
@@ -7863,7 +7863,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f2ee1ed8",
@@ -7886,7 +7886,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_62a8cdbe",
@@ -7909,7 +7909,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1ae118ee",
@@ -7932,7 +7932,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0cd9c4b6",
@@ -7955,7 +7955,7 @@
     "estadoVigencia": "proxima",
     "pagina": 25,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_265e4f53",
@@ -7978,7 +7978,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_b0a83743",
@@ -8001,7 +8001,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a265ab26",
@@ -8024,7 +8024,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_79df52fb",
@@ -8047,7 +8047,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_8ff84619",
@@ -8070,7 +8070,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_81294583",
@@ -8093,7 +8093,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_07ad40ae",
@@ -8116,7 +8116,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a3d88e8c",
@@ -8139,7 +8139,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_141af4cc",
@@ -8162,7 +8162,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_e7cf5ff3",
@@ -8185,7 +8185,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6a11cd0c",
@@ -8208,7 +8208,7 @@
     "estadoVigencia": "activa",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_7d886407",
@@ -8231,7 +8231,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_41d03b28",
@@ -8254,7 +8254,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a8e91638",
@@ -8277,7 +8277,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0204885c",
@@ -8300,7 +8300,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_284dea6a",
@@ -8323,7 +8323,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_27b5a0b4",
@@ -8346,7 +8346,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_8c9fce76",
@@ -8368,8 +8368,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 13,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b25bf6e6",
@@ -8392,7 +8392,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d3a0ea35",
@@ -8415,7 +8415,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_48064e08",
@@ -8438,7 +8438,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_ef025ad3",
@@ -8461,7 +8461,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_3d827b7e",
@@ -8484,7 +8484,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_44f3dea7",
@@ -8507,7 +8507,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_614f6ce1",
@@ -8530,7 +8530,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0958da11",
@@ -8553,7 +8553,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c2f65ec0",
@@ -8576,7 +8576,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_449e47cd",
@@ -8599,7 +8599,7 @@
     "estadoVigencia": "proxima",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4bc0c51d",
@@ -8622,7 +8622,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_8432bb39",
@@ -8645,7 +8645,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_427d68f7",
@@ -8668,7 +8668,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_5721492f",
@@ -8691,7 +8691,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_73235d8b",
@@ -8714,7 +8714,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_24e4e142",
@@ -8737,7 +8737,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_112ed683",
@@ -8760,7 +8760,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9ec4a002",
@@ -8783,7 +8783,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_939ae742",
@@ -8806,7 +8806,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0b5d89e8",
@@ -8829,7 +8829,7 @@
     "estadoVigencia": "proxima",
     "pagina": 15,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d5e4a599",
@@ -8852,7 +8852,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f6fe3676",
@@ -8875,7 +8875,7 @@
     "estadoVigencia": "proxima",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_1c9705b3",
@@ -8898,7 +8898,7 @@
     "estadoVigencia": "proxima",
     "pagina": 1,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_234c9321",
@@ -8921,7 +8921,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_22b6d468",
@@ -8944,7 +8944,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_80e81ce3",
@@ -8966,8 +8966,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 6,
-    "modelo": "groq:openai/gpt-oss-120b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-120b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e731ae8e",
@@ -8990,7 +8990,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a2b89ee6",
@@ -9013,7 +9013,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3b47e646",
@@ -9036,7 +9036,7 @@
     "estadoVigencia": "proxima",
     "pagina": 27,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5a41122f",
@@ -9059,7 +9059,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_bc037bb3",
@@ -9082,7 +9082,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b630a966",
@@ -9105,7 +9105,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4f9f011b",
@@ -9128,7 +9128,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_c9a80267",
@@ -9151,7 +9151,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_4aa72267",
@@ -9174,7 +9174,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_598a5b39",
@@ -9197,7 +9197,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_68e41c44",
@@ -9220,7 +9220,7 @@
     "estadoVigencia": "proxima",
     "pagina": 35,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_86a1e07c",
@@ -9243,7 +9243,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b499d4b6",
@@ -9266,7 +9266,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_ce38a85d",
@@ -9289,7 +9289,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_2852be9f",
@@ -9311,8 +9311,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 6,
-    "modelo": "groq:openai/gpt-oss-120b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-120b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_dd8074fa",
@@ -9335,7 +9335,7 @@
     "estadoVigencia": "proxima",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a1b6a548",
@@ -9358,7 +9358,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_71b3effc",
@@ -9381,7 +9381,7 @@
     "estadoVigencia": "activa",
     "pagina": 29,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_4a2b2fd5",
@@ -9403,8 +9403,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_cc289be5",
@@ -9426,8 +9426,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_63445abf",
@@ -9449,8 +9449,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_2e3d9519",
@@ -9472,8 +9472,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_12b64951",
@@ -9495,8 +9495,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_e607f34c",
@@ -9518,8 +9518,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_666a4ea6",
@@ -9542,7 +9542,7 @@
     "estadoVigencia": "activa",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e3c6e394",
@@ -9565,7 +9565,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_42961e77",
@@ -9588,7 +9588,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4cab56aa",
@@ -9611,7 +9611,7 @@
     "estadoVigencia": "proxima",
     "pagina": 31,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_a434126f",
@@ -9634,7 +9634,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_9092f55b",
@@ -9657,7 +9657,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_ee562a7f",
@@ -9680,7 +9680,7 @@
     "estadoVigencia": "proxima",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e0a96180",
@@ -9703,7 +9703,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_ef12b7a7",
@@ -9726,7 +9726,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_5319e43d",
@@ -9749,7 +9749,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b2a1dc25",
@@ -9772,7 +9772,7 @@
     "estadoVigencia": "proxima",
     "pagina": 21,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_419e6fce",
@@ -9795,7 +9795,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_7a16c115",
@@ -9818,7 +9818,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b6423e3a",
@@ -9841,7 +9841,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9b05815a",
@@ -9864,7 +9864,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9d50b276",
@@ -9887,7 +9887,7 @@
     "estadoVigencia": "proxima",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_17884050",
@@ -9910,7 +9910,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_dccb6d88",
@@ -9933,7 +9933,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_1c621a4c",
@@ -9956,7 +9956,7 @@
     "estadoVigencia": "proxima",
     "pagina": 33,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_db5eaf8b",
@@ -9979,7 +9979,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_b8352afa",
@@ -10002,7 +10002,7 @@
     "estadoVigencia": "activa",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_0a6e0868",
@@ -10025,7 +10025,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6b70fac1",
@@ -10048,7 +10048,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_da081924",
@@ -10071,7 +10071,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a425fb68",
@@ -10094,7 +10094,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_e02ba638",
@@ -10117,7 +10117,7 @@
     "estadoVigencia": "proxima",
     "pagina": 37,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b14d8a4f",
@@ -10140,7 +10140,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_cdb8d493",
@@ -10163,7 +10163,7 @@
     "estadoVigencia": "activa",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_18fd4f91",
@@ -10186,7 +10186,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a8e6e3dc",
@@ -10209,7 +10209,7 @@
     "estadoVigencia": "proxima",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_5f7d9584",
@@ -10232,7 +10232,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_0e1c316e",
@@ -10255,7 +10255,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_740f4879",
@@ -10278,7 +10278,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_0c997dbb",
@@ -10301,7 +10301,7 @@
     "estadoVigencia": "activa",
     "pagina": 39,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b764bcc5",
@@ -10324,7 +10324,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_001646d7",
@@ -10347,7 +10347,7 @@
     "estadoVigencia": "activa",
     "pagina": 19,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_787ccbb3",
@@ -10370,7 +10370,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d93a702f",
@@ -10393,7 +10393,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a4bdea03",
@@ -10416,7 +10416,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_f1b5c6e7",
@@ -10439,7 +10439,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_4ae154c7",
@@ -10462,7 +10462,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_492b56b8",
@@ -10485,7 +10485,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_8ebb75f0",
@@ -10508,7 +10508,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_45012aef",
@@ -10531,7 +10531,7 @@
     "estadoVigencia": "proxima",
     "pagina": 23,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_214c7c64",
@@ -10554,7 +10554,7 @@
     "estadoVigencia": "proxima",
     "pagina": 41,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a583267a",
@@ -10577,7 +10577,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_d87f9aed",
@@ -10600,7 +10600,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_6b774eb5",
@@ -10622,8 +10622,8 @@
     "fechaFin": "2026-12-20",
     "estadoVigencia": "proxima",
     "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_c43ed10f",
@@ -10646,7 +10646,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_b16646fb",
@@ -10669,7 +10669,7 @@
     "estadoVigencia": "proxima",
     "pagina": 7,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_9e44b908",
@@ -10692,7 +10692,7 @@
     "estadoVigencia": "proxima",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_ae3fb34c",
@@ -10715,7 +10715,7 @@
     "estadoVigencia": "proxima",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_87f169b8",
@@ -10737,8 +10737,8 @@
     "fechaFin": "2026-12-20",
     "estadoVigencia": "activa",
     "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_a7687271",
@@ -10761,7 +10761,7 @@
     "estadoVigencia": "proxima",
     "pagina": 13,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_51307659",
@@ -10783,8 +10783,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 6,
-    "modelo": "groq:openai/gpt-oss-120b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-120b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_fabd2e81",
@@ -10806,8 +10806,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_223839e2",
@@ -10829,8 +10829,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_9098c409",
@@ -10852,8 +10852,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_189515de",
@@ -10875,8 +10875,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_2a9b31f8",
@@ -10898,8 +10898,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_4e5a68d0",
@@ -10921,8 +10921,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 9,
-    "modelo": "groq:openai/gpt-oss-20b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-20b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_5f8562a4",
@@ -10945,7 +10945,7 @@
     "estadoVigencia": "activa",
     "pagina": 11,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Aldi_510a3249",
@@ -10968,7 +10968,7 @@
     "estadoVigencia": "activa",
     "pagina": 17,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_DIA_26e44082",
@@ -10990,8 +10990,8 @@
     "fechaFin": null,
     "estadoVigencia": "activa",
     "pagina": 6,
-    "modelo": "groq:openai/gpt-oss-120b",
-    "actualizado": "2026-12-16"
+    "modelo": "groq:openai/gpt-oss-120b (caché)",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_87e9e334",
@@ -11014,7 +11014,7 @@
     "estadoVigencia": "activa",
     "pagina": 9,
     "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_3f1a7778",
@@ -11022,8 +11022,8 @@
     "super": "Lidl",
     "supermercado": "Lidl",
     "producto": "Pierna de cordero Aprox. 1,5 kg",
-    "precio": 28.48,
-    "precioSocio": 28.48,
+    "precio": 28.49,
+    "precioSocio": 28.49,
     "precioAnterior": null,
     "precioPorKg": 18.99,
     "descuentoPct": 0,
@@ -11036,8 +11036,8 @@
     "fechaFin": "2026-12-20",
     "estadoVigencia": "proxima",
     "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_894ee8df",
@@ -11059,8 +11059,8 @@
     "fechaFin": "2026-12-20",
     "estadoVigencia": "activa",
     "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-17"
   },
   {
     "id": "ES_Lidl_28f8cafb",
@@ -11082,7 +11082,7 @@
     "fechaFin": "2026-12-20",
     "estadoVigencia": "proxima",
     "pagina": 33,
-    "modelo": "gemini:gemini-3.5-flash-lite (caché)",
-    "actualizado": "2026-12-16"
+    "modelo": "gemini:gemini-3.5-flash-lite",
+    "actualizado": "2026-12-17"
   }
 ]
